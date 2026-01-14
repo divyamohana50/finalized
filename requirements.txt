@@ -1,0 +1,7 @@
+sentence-transformers>=2.2.2
+faiss-cpu
+python-dotenv
+pandas
+requests
+scikit-learn
+streamlit
